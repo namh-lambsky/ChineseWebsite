@@ -1,0 +1,10 @@
+HSK NEON 21 · Conversaciones ampliadas
+1. Exporta tu progreso JSON y guarda una copia del proyecto.
+2. Extrae el ZIP en la carpeta del proyecto, conservando las subcarpetas. Reemplaza los archivos de código cuando se solicite.
+3. Abre chinesseneon.html. En Repaso encontrarás Conversaciones. En Actividades encontrarás Completar diálogos.
+4. Voz y Dictados eligen contenido al azar sin repetir hasta recorrer su banco. El reconocimiento de voz requiere un navegador compatible y permiso de micrófono. Puede utilizar servicios en línea del navegador.
+5. Las ilustraciones del gato están en assets/activities/gato-historias.svg, gato-dictados.svg, gato-voz.svg, gato-trazos.svg, gato-gramatica.svg, gato-tonos.svg y gato-completar.svg. Puedes sustituir cada SVG conservando el nombre.
+6. La voz se compara por transcripción. La precisión de los tonos requiere evaluación humana.
+7. Para instalación como aplicación y caché offline usa localhost o HTTPS. Los archivos locales también abren sin conexión, con las limitaciones de voz del navegador.
+Pinyin generado con pypinyin 0.56.0. Consulta LICENSE-pypinyin.txt.
+En palabras con varias lecturas, el pinyin automático puede requerir revisión según el contexto.

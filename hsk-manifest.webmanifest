@@ -1,0 +1,1 @@
+{"name": "HSK 1 Neon · Práctica", "short_name": "HSK Neon", "start_url": "./chinesseneon.html", "scope": "./", "display": "standalone", "background_color": "#07080f", "theme_color": "#0f1220", "icons": [{"src": "./hsk-icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "./hsk-icon-512.png", "sizes": "512x512", "type": "image/png"}]}
