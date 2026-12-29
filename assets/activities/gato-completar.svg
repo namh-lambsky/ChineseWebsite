@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img" aria-label="Gato naranja practicando completar">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1529"/><stop offset="1" stop-color="#16384b"/></linearGradient><linearGradient id="fur" x2=".8" y2="1"><stop stop-color="#ffc571"/><stop offset="1" stop-color="#f4772d"/></linearGradient></defs>
+<rect width="480" height="260" rx="20" fill="url(#bg)"/>
+<g stroke="#57dce8" opacity=".17" fill="none"><path d="M0 210 H480 M0 232 H480 M40 0 V260 M100 0 V260 M160 0 V260 M220 0 V260 M280 0 V260 M340 0 V260 M400 0 V260 M460 0 V260"/></g>
+<g fill="#ffca72"><path d="M34 35 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/><path d="M221 29 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/></g>
+<ellipse cx="143" cy="226" rx="91" ry="12" fill="#071324" opacity=".7"/>
+<path d="M183 198 Q239 210 226 151 Q219 135 211 148 Q222 186 185 181" fill="none" stroke="#f58b37" stroke-width="15" stroke-linecap="round"/>
+<ellipse cx="133" cy="178" rx="56" ry="48" fill="url(#fur)" stroke="#ffce86" stroke-width="3"/>
+<ellipse cx="132" cy="184" rx="32" ry="34" fill="#ffe3b0"/>
+<path d="M69 95 L76 46 L111 72 M150 71 L187 44 L194 99" fill="#f88c36" stroke="#ffd18b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M78 81 L82 58 L101 75 M163 75 L181 57 L185 83" fill="#ffb399"/>
+<ellipse cx="131" cy="111" rx="66" ry="53" fill="url(#fur)" stroke="#ffd18b" stroke-width="3"/>
+<path d="M114 62 l6 19 M132 59 v21 M151 63 l-6 18" stroke="#c75c20" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="105" cy="108" rx="8" ry="12" fill="#263145"/><ellipse cx="156" cy="108" rx="8" ry="12" fill="#263145"/>
+<circle cx="107" cy="104" r="3" fill="white"/><circle cx="158" cy="104" r="3" fill="white"/>
+<ellipse cx="130" cy="129" rx="24" ry="15" fill="#ffe3b0"/><path d="M122 120 Q130 116 138 120 L130 127Z" fill="#d95352"/>
+<path d="M130 126 Q122 138 114 130 M130 126 Q138 138 146 130" fill="none" stroke="#743b32" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M82 122 l-24 -5 M83 130 l-25 3 M179 122 l25 -5 M178 130 l25 3" stroke="#ffe2ac" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M87 153 Q133 171 176 153" fill="none" stroke="#e93655" stroke-width="9" stroke-linecap="round"/><circle cx="132" cy="165" r="9" fill="#52e4e9" stroke="#fff1bd" stroke-width="2"/>
+<ellipse cx="92" cy="207" rx="22" ry="13" fill="#ffb65b"/><ellipse cx="170" cy="207" rx="22" ry="13" fill="#ffb65b"/>
+<g transform="translate(257 72)"><path d="M0 0 H128 Q140 0 140 14 V50 Q140 62 128 62 H44 L22 80 V62 H12 Q0 62 0 50Z" fill="#244b65" stroke="#6debf0" stroke-width="3"/><path d="M18 24 H54 M68 24 H120 M18 40 H95" stroke="#a5f5ee" stroke-width="4" stroke-linecap="round"/><rect x="39" y="96" width="94" height="37" rx="8" fill="#70422a" stroke="#ffc367" stroke-width="3"/><path d="M58 114 H112" stroke="#ffe1a2" stroke-width="4" stroke-linecap="round"/></g>
+<ellipse cx="185" cy="170" rx="16" ry="11" transform="rotate(-20 185 170)" fill="#ffad50" stroke="#ffd18b" stroke-width="2"/>
+</svg>
